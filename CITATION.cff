@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Drift-Aware Conformal Prediction for Reliable Data Analytics: experiment code"
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Alrikaby
+    given-names: Zenab
+    affiliation: Melbourne Institute of Technology
+  - family-names: Al-Omairi
+    given-names: Lamyaa
+    affiliation: Melbourne Institute of Technology
+  - family-names: Hussien
+    given-names: Naseer Ali
+    affiliation: Al-Ayen Iraqi University
+keywords:
+  - conformal prediction
+  - concept drift
+  - uncertainty quantification
+  - online calibration
